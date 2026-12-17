@@ -1,0 +1,3 @@
+dir,total_boundaries,participants,trajectory_available,minimum_change_met,threshold_sustained,median_latency_s
+A->NA,76,19,76,55,55,14.0
+NA->A,57,19,57,45,45,22.0

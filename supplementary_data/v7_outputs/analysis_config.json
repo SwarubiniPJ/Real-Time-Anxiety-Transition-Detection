@@ -1,0 +1,63 @@
+{
+  "SEED": 20250308,
+  "FS": 500,
+  "ECG_COL": 0,
+  "ECG_BAND": [
+    0.5,
+    20.0
+  ],
+  "FILTER_ORDER": 2,
+  "WINDOW_S": 60.0,
+  "STEP_S": 30.0,
+  "GUARD_S": 15.0,
+  "PURITY": 0.8,
+  "MIN_BEATS_STATE": 20,
+  "MIN_BEATS_TRANSITION": 3,
+  "MAX_CORRECTION_FRACTION": 0.2,
+  "MAX_GAP_S": 3.0,
+  "MIN_SUBJECT_NN": 100,
+  "RECORDING_TOLERANCE_S": 2.0,
+  "PRIMARY_W": 60,
+  "PRIMARY_FEATURES": [
+    "MHR",
+    "SDNN",
+    "RMSSD",
+    "pNN50"
+  ],
+  "N_SIGNFLIP": 20000,
+  "N_BOOT": 5000,
+  "N_TRANSITION_PERM": 1000,
+  "ANALYSIS_VERSION": "thesis_methodology_v3_2026-09-02",
+  "CORE_FEATS": [
+    "MHR",
+    "SDNN",
+    "RMSSD",
+    "pNN50"
+  ],
+  "FULL_FEATS": [
+    "MeanNN",
+    "MHR",
+    "SDHR",
+    "SDNN",
+    "RMSSD",
+    "pNN50",
+    "LF",
+    "HF",
+    "LFHF",
+    "SampEn",
+    "DFA_a1",
+    "ecg_skew",
+    "ecg_kurt",
+    "ecg_ampstd"
+  ],
+  "TRANSITION_FEATS": [
+    "MHR",
+    "dMHR_pp",
+    "dSDNN_pp",
+    "dRMSSD_pp",
+    "wav_energy",
+    "wav_center",
+    "wav_peakoff"
+  ],
+  "TRANSITION_NEG_STEP_S": 60.0
+}

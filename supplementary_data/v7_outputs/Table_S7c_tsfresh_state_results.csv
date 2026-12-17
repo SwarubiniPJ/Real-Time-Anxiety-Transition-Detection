@@ -1,0 +1,2 @@
+analysis,status,n,prevalence,roc_auc,average_precision,balanced_accuracy,macro_f1,brier,brier_skill,calibration_intercept,calibration_slope,ece,mean_subject_auc,median_subject_auc,subject_auc_min,subject_auc_max,mean_subject_auc_ci_lo,mean_subject_auc_ci_hi
+tsfresh_state,secondary_clip_level,152,0.5,0.49203601108033246,0.48109855354197983,0.5263157894736842,0.5263157894736842,0.3122423185936345,-0.24896927437453797,-0.02933124466944776,0.02820687844185512,0.2320635895634326,0.5032894736842105,0.5,0.125,0.8125,0.40460526315789475,0.5986842105263158

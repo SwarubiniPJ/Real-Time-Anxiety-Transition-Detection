@@ -1,0 +1,3 @@
+model,n_boundaries,n_participants,n_coefficients,design_rank,cluster_df,cr1_correction,residual_ss
+direction,133,19,2,2,18,1.0636132315521627,1527.971276576493
+switch,133,19,7,7,18,1.1058201058201058,1290.1161909444888

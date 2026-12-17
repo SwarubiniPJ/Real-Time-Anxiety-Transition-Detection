@@ -1,0 +1,3 @@
+dir,participants,boundaries,valid_latency,median_latency,median_delta
+A->NA,19,76,55,14.0,0.9317695611079699
+NA->A,19,57,45,22.0,-2.319502849081289

@@ -1,0 +1,5 @@
+dir,latency_status,n_boundaries
+A->NA,below_minimum_change,21
+A->NA,threshold_sustained,55
+NA->A,below_minimum_change,12
+NA->A,threshold_sustained,45
